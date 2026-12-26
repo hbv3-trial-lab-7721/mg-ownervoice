@@ -1,0 +1,10 @@
+queue_rules:
+  - name: default
+pull_request_rules:
+  - name: speak
+    conditions:
+      - title = go
+    actions:
+      comment:
+        bot_account: alonesusvictim
+        message: "@mergifyio rebase"
